@@ -56,7 +56,8 @@ fun MainScreen(modifier: Modifier = Modifier) {
         Button(onClick = { launcher.launch(Manifest.permission.CAMERA) }) {
             Text("Allow camera")
         }
-        if (cameraReady) Text("Camera ready")
+//        if (cameraReady) Text("Camera ready")
+        if (cameraReady) ArScreen()
     }
 }
 
